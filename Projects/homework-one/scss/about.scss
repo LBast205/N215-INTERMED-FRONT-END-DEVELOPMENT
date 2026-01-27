@@ -1,0 +1,15 @@
+.about{
+    height: fit-content;
+    background-color:  	#877778;
+    padding: 0 100px 0 100px;
+    display: flex;
+    justify-content: space-between;
+
+    p{
+        color: rgb(233, 221, 213);
+        padding: 25px;
+    }
+    img{
+        height: 300px;
+    }
+}
