@@ -1,0 +1,31 @@
+@font-face {
+    font-family: Roboto-Regular;
+    src: url(fonts/Roboto-Regular.ttf);
+}
+
+@font-face {
+    font-family: Roboto-Light;
+    src: url(fonts/Roboto-Light.ttf);
+}
+
+//Does not work - might be a software issue on my end, or I just screwed something up. Either way will advoid using until fixed
+// @font-face {
+//     font-family: Roboto-Bold-Italic;
+//     src: url(fonts/Roboto-Bold-Italic.ttf);
+// }
+
+.roboto{
+    font-family: Roboto-Regular;
+}
+
+.roboto-light{
+    font-family: Roboto-Light;
+}
+
+.roboto-bold-italic{
+    font-family: Roboto-Regular;
+    //Manually italicizing and bolding due to Roboto-Bold-Italic not working
+    font-weight: 600;
+    font-style: italic;
+    
+}

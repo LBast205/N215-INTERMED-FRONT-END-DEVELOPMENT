@@ -1,0 +1,30 @@
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    
+    height: 1067px;
+
+    background: transparent url('../images/cakeshopTwo.jpg') no-repeat padding-box;
+    opacity: 1;
+    background-size: cover;
+
+    .hero-title{
+        width: 365px;
+        height: 358px;
+        background: rgb(232, 207, 224, 0.78) 0% 0% no-repeat padding-box;
+
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        border-radius: 100%;
+
+        h1{
+            text-align: center;
+            font: normal normal bold 60px/69px Arial;
+            letter-spacing: 0px;
+            color: #7A5239;
+            
+        }
+    }
+}

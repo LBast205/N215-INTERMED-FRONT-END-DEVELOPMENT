@@ -1,0 +1,56 @@
+.cakes{
+    height: 1067px;
+    background: #E9E8BE 0% 0% no-repeat padding-box;
+    text-align: center;
+    letter-spacing: 0px;
+    color: #7A5239;
+    
+    h1{
+        padding-top: 101px;
+        padding-bottom: 135px;
+        font: normal normal normal 32px/37px Arial;
+    }
+    .cake-container{
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        
+        .cake{
+            width: 484px;
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            flex-direction: column;
+
+            .cake-img{
+                width: 336px;
+                height: 450px;
+                border: 3px solid #FFFFFF;
+            }
+            p{
+                font: italic normal bold 16px/21px;
+                padding-top: 48px;
+                padding-bottom: 78px;
+            }
+        }
+    }
+
+}
+
+.cake-one{
+    background: transparent url('../images/chocolatecake.jpg') 0% 0% no-repeat padding-box;
+    background-size: cover;
+    background-position: 50%;
+}
+
+.cake-two{
+    background: transparent url('../images/classicweddingcake.jpg') 0% 0% no-repeat padding-box;
+    background-size: cover;
+    background-position: 50%;
+}
+
+.cake-three{
+    background: transparent url('../images/springweddingcake.jpg') 0% 0% no-repeat padding-box;
+    background-size: cover;
+    background-position: 50%;
+}

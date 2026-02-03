@@ -1,0 +1,19 @@
+@use 'variables' as *;
+
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    
+    height: 500px;
+    background-color: chocolate;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: linear-gradient(rgba(0,0,0,.4), rgba(0,0,0,.4)), url(../images/1.jpg);
+
+    .hero-content{
+        color: aliceblue;
+        text-align: center;
+    }
+}

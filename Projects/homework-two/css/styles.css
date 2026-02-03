@@ -1,0 +1,330 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+h1, h2, h3, h4, h5, h6, p {
+  margin-bottom: 16px;
+}
+
+#app {
+  max-width: 1920px;
+  margin: 0 auto;
+}
+
+@font-face {
+  font-family: Roboto-Regular;
+  src: url(fonts/Roboto-Regular.ttf);
+}
+@font-face {
+  font-family: Roboto-Light;
+  src: url(fonts/Roboto-Light.ttf);
+}
+.roboto {
+  font-family: Roboto-Regular;
+}
+
+.roboto-light {
+  font-family: Roboto-Light;
+}
+
+.roboto-bold-italic {
+  font-family: Roboto-Regular;
+  font-weight: 600;
+  font-style: italic;
+}
+
+nav {
+  height: 100px;
+  width: 1920px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  position: fixed;
+  border: 1px solid var(--unnamed-color-707070);
+  background: rgba(232, 207, 224, 0.89) 0% 0% no-repeat padding-box;
+  border: 1px solid #707070;
+}
+nav a {
+  text-decoration: none;
+  text-align: center;
+  font: normal normal 300 16px/21px;
+  letter-spacing: 0px;
+  color: #7A5239;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  height: 1067px;
+  background: transparent url("../images/cakeshopTwo.jpg") no-repeat padding-box;
+  opacity: 1;
+  background-size: cover;
+}
+.hero .hero-title {
+  width: 365px;
+  height: 358px;
+  background: rgba(232, 207, 224, 0.78) 0% 0% no-repeat padding-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  border-radius: 100%;
+}
+.hero .hero-title h1 {
+  text-align: center;
+  font: normal normal bold 60px/69px Arial;
+  letter-spacing: 0px;
+  color: #7A5239;
+}
+
+.owner {
+  height: 400px;
+  background: #E8CFE0 0% 0% no-repeat padding-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.owner .owner-img {
+  width: 362px;
+  height: 235px;
+  background: transparent url("../images/Claire-Ptak.jpg") 0% 0% no-repeat padding-box;
+  border: 3px solid #7A5239;
+  background-size: cover;
+  border-radius: 100%;
+  margin-right: 35px;
+  margin-bottom: 129px;
+  margin-top: 36px;
+}
+.owner .owner-description {
+  width: 686px;
+  margin-bottom: 129px;
+  margin-top: 36px;
+  text-align: center;
+  letter-spacing: 0px;
+  color: #7A5239;
+}
+.owner .owner-description h1 {
+  font: normal normal normal 32px/37px Arial;
+}
+.owner .owner-description h2 {
+  font: normal normal normal 26px/31px Arial;
+}
+.owner .owner-description p {
+  width: 574px;
+  margin-top: 37px;
+  margin-left: 56px;
+  font: italic normal bold 16px/18px Arial;
+}
+
+.about {
+  height: 1067px;
+  background: #E9E8BE 0% 0% no-repeat padding-box;
+  text-align: center;
+  letter-spacing: 0px;
+  color: #7A5239;
+}
+.about h1 {
+  padding-top: 109px;
+  padding-bottom: 51px;
+  font: normal normal normal 32px/37px Arial;
+}
+.about .about-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+.about .about-container .employee {
+  width: 484px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: column;
+}
+.about .about-container .employee h2 {
+  font: normal normal normal 26px/31px Arial;
+}
+.about .about-container .employee .employee-name {
+  font: normal normal normal 16px/18px Arial;
+  padding-top: 22px;
+  padding-bottom: 42px;
+}
+.about .about-container .employee .employee-img {
+  width: 440px;
+  height: 296px;
+  border: 3px solid #FFFFFF;
+  background-size: cover;
+  border-radius: 100%;
+}
+.about .about-container .employee p {
+  font: italic normal bold 16px/21px;
+  padding-top: 91px;
+}
+
+.employee-one {
+  background: transparent url("../images/bakerOne.jpg") 0% 0% no-repeat padding-box;
+  background-position: 50%;
+}
+
+.employee-two {
+  background: transparent url("../images/bakerTwo.jpg") 0% 0% no-repeat padding-box;
+}
+
+.contact {
+  height: 309px;
+  background: #E8CFE0 0% 0% no-repeat padding-box;
+  text-align: center;
+  letter-spacing: 0px;
+  color: #7A5239;
+}
+.contact h1 {
+  font: normal normal normal 32px/37px Arial;
+  padding-top: 51px;
+}
+.contact .contact-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.contact .contact-container .contact-img {
+  width: 100px;
+  height: 100px;
+  background: transparent url("../images/laptop.png") 0% 0% no-repeat padding-box;
+  background-size: cover;
+  margin: 0 33px 114px 589px;
+}
+.contact .contact-container p {
+  font: normal normal normal 16px/18px Arial;
+  width: 448px;
+  height: 172px;
+  margin: 26px 750px 0 33px;
+}
+
+.cakes {
+  height: 1067px;
+  background: #E9E8BE 0% 0% no-repeat padding-box;
+  text-align: center;
+  letter-spacing: 0px;
+  color: #7A5239;
+}
+.cakes h1 {
+  padding-top: 101px;
+  padding-bottom: 135px;
+  font: normal normal normal 32px/37px Arial;
+}
+.cakes .cake-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+.cakes .cake-container .cake {
+  width: 484px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-direction: column;
+}
+.cakes .cake-container .cake .cake-img {
+  width: 336px;
+  height: 450px;
+  border: 3px solid #FFFFFF;
+}
+.cakes .cake-container .cake p {
+  font: italic normal bold 16px/21px;
+  padding-top: 48px;
+  padding-bottom: 78px;
+}
+
+.cake-one {
+  background: transparent url("../images/chocolatecake.jpg") 0% 0% no-repeat padding-box;
+  background-size: cover;
+  background-position: 50%;
+}
+
+.cake-two {
+  background: transparent url("../images/classicweddingcake.jpg") 0% 0% no-repeat padding-box;
+  background-size: cover;
+  background-position: 50%;
+}
+
+.cake-three {
+  background: transparent url("../images/springweddingcake.jpg") 0% 0% no-repeat padding-box;
+  background-size: cover;
+  background-position: 50%;
+}
+
+.pre-order {
+  height: 309px;
+  background: #E8CFE0 0% 0% no-repeat padding-box;
+}
+
+.order {
+  height: 1067px;
+  background: #E9E8BE 0% 0% no-repeat padding-box;
+}
+.order h1 {
+  text-align: center;
+  font: normal normal normal 32px/37px Arial;
+  letter-spacing: 0px;
+  color: #7A5239;
+  padding-top: 105px;
+}
+
+.post-order {
+  height: 309px;
+  background: #E8CFE0 0% 0% no-repeat padding-box;
+}
+
+.reviews {
+  height: 1067px;
+  background: #E9E8BE 0% 0% no-repeat padding-box;
+  text-align: center;
+  letter-spacing: 0px;
+  color: #7A5239;
+}
+.reviews h1 {
+  font: normal normal normal 32px/37px Arial;
+  padding-top: 103px;
+  margin-bottom: 69px;
+}
+.reviews .review {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 135px;
+}
+.reviews .review .review-img {
+  width: 210px;
+  height: 212px;
+  border: 3px solid #FFFFFF;
+  border-radius: 100%;
+}
+.reviews .review .review-description {
+  width: 450px;
+  margin-left: 35px;
+}
+.reviews .review .review-description h2 {
+  font: normal normal normal 26px/31px Arial;
+  margin-bottom: 31px;
+}
+.reviews .review .review-description p {
+  font: italic normal bold 16px/21px;
+  margin-bottom: 60px;
+}
+
+.reviewer-one {
+  background: transparent url("../images/weddingCakeCouple.jpg") 0% 0% no-repeat padding-box;
+  background-size: cover;
+  background-position: 0 50%;
+}
+
+.reviewer-two {
+  background: transparent url("../images/birthdayParty.jpg") 0% 0% no-repeat padding-box;
+  background-size: cover;
+  background-position: 0 50%;
+}

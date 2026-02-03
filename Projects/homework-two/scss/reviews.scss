@@ -1,0 +1,50 @@
+.reviews{
+    height: 1067px;
+    background: #E9E8BE 0% 0% no-repeat padding-box;
+    text-align: center;
+    letter-spacing: 0px;
+    color: #7A5239;
+
+    h1{
+        font: normal normal normal 32px/37px Arial;
+        padding-top: 103px;
+        margin-bottom: 69px;
+    }
+    .review{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 135px;
+
+        .review-img{
+            width: 210px;
+            height: 212px;
+            border: 3px solid #FFFFFF;
+            border-radius: 100%;
+        }
+        .review-description{
+            width: 450px;
+            margin-left: 35px;
+            
+            h2{
+                font: normal normal normal 26px/31px Arial;
+                margin-bottom: 31px;
+            }
+            p{
+                font: italic normal bold 16px/21px;
+                margin-bottom: 60px;
+            }
+        }
+    }
+}
+.reviewer-one{
+    background: transparent url('../images/weddingCakeCouple.jpg') 0% 0% no-repeat padding-box;
+    background-size: cover;
+    background-position: 0 50%;
+}
+
+.reviewer-two{
+    background: transparent url('../images/birthdayParty.jpg') 0% 0% no-repeat padding-box;
+    background-size: cover;
+    background-position: 0 50%;
+}
